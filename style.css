@@ -1,0 +1,600 @@
+/* Importar uma fonte similar à do LinkedIn */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --linkedin-blue: #0a66c2;
+    --linkedin-dark-blue: #004182;
+    --linkedin-text-color: rgba(0,0,0,.9);
+    --linkedin-secondary-text-color: rgba(0,0,0,.6);
+    --linkedin-border-color: rgba(0,0,0,.08);
+    --linkedin-bg-color: #f3f2ef;
+    --card-bg-color: #fff;
+    --button-primary-bg: #0a66c2;
+    --button-primary-text: #fff;
+    --button-secondary-bg: #e6e6e6;
+    --button-secondary-text: #0a66c2;
+    --button-tertiary-bg: transparent;
+    --button-tertiary-text: rgba(0,0,0,.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--linkedin-bg-color);
+    color: var(--linkedin-text-color);
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: var(--linkedin-blue);
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    display: flex;
+    max-width: 1128px; /* Largura aproximada do layout do LinkedIn */
+    margin: 20px auto;
+    gap: 20px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--card-bg-color);
+    padding: 0 24px;
+    height: 52px;
+    border-bottom: 1px solid var(--linkedin-border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.linkedin-logo {
+    width: 34px;
+    height: 34px;
+    background-color: var(--linkedin-blue);
+    border-radius: 4px; /* Simula o ícone do LinkedIn */
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #eef3f8;
+    border-radius: 4px;
+    padding: 6px 12px;
+    width: 280px;
+}
+
+.search-bar i {
+    color: rgba(0,0,0,.6);
+    margin-right: 8px;
+}
+
+.search-bar input {
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 14px;
+    color: var(--linkedin-text-color);
+    width: 100%;
+}
+
+.navbar-right ul {
+    display: flex;
+    align-items: center;
+    margin-left: 20px; /* Ajuste para o espaçamento à direita */
+}
+
+.navbar-right ul li {
+    position: relative;
+    padding: 0 10px;
+}
+
+.navbar-right ul li a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--linkedin-secondary-text-color);
+    font-size: 12px;
+    font-weight: 400;
+    padding: 6px 0;
+}
+
+.navbar-right ul li a:hover {
+    color: var(--linkedin-text-color);
+}
+
+.navbar-right ul li a i {
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+
+.profile-menu img,
+.navbar-right .work-menu i {
+    font-size: 20px;
+}
+
+.profile-menu img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 2px;
+}
+
+.profile-menu span,
+.work-menu span {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.premium-link {
+    color: #925303 !important; /* Cor específica para o link Premium */
+    text-align: center;
+    padding-left: 10px;
+    border-left: 1px solid var(--linkedin-border-color);
+    white-space: nowrap; /* Evita quebra de linha */
+}
+
+/* Sidebar Right */
+.sidebar-right {
+    flex-basis: 300px; /* Largura da sidebar direita */
+    flex-shrink: 0;
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 8px;
+    border: 1px solid var(--linkedin-border-color);
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: var(--linkedin-secondary-text-color);
+    margin-bottom: 8px;
+}
+
+.card a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.promoted-ad .ad-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.promoted-ad .ad-content img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.invite-leader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.invite-leader img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.premium-promo .profile-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: flex-start;
+}
+
+.premium-promo .profile-item:last-child {
+    margin-bottom: 0;
+}
+
+.premium-promo .profile-item img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.premium-promo .profile-item h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 2px;
+    display: flex;
+    align-items: center;
+}
+
+.premium-promo .profile-item h4 i {
+    color: #e7a33e; /* Cor do ícone de diamante */
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+.premium-promo .profile-item p {
+    font-size: 13px;
+    color: var(--linkedin-secondary-text-color);
+    margin-bottom: 4px;
+}
+
+.message-btn, .connect-btn {
+    background-color: transparent;
+    color: var(--linkedin-blue);
+    border: 1px solid var(--linkedin-blue);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.message-btn:hover, .connect-btn:hover {
+    background-color: rgba(10, 102, 194, 0.1);
+}
+
+.people-you-may-know .profile-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.people-you-may-know .profile-item img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.people-you-may-know .profile-item h4 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+/* Main Content */
+.main-content {
+    flex-grow: 1;
+    flex-basis: 798px; /* Largura aproximada do conteúdo principal */
+}
+
+.profile-card {
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    border: 1px solid var(--linkedin-border-color);
+}
+
+.profile-banner {
+    height: 180px; /* Altura do banner */
+    background-color: #d1e7dd; /* Cor de placeholder */
+    position: relative;
+}
+
+.profile-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header {
+    padding: 0 24px 24px 24px;
+    position: relative;
+    margin-top: -60px; /* Sobrepõe a foto de perfil no banner */
+}
+
+.profile-picture {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid var(--card-bg-color);
+    object-fit: cover;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.profile-info h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.verified-icon {
+    color: var(--linkedin-blue);
+    font-size: 18px;
+    margin-left: 8px;
+}
+
+.headline {
+    font-size: 16px;
+    color: var(--linkedin-text-color);
+    margin-bottom: 4px;
+}
+
+.location {
+    font-size: 14px;
+    color: var(--linkedin-secondary-text-color);
+    margin-bottom: 4px;
+}
+
+.contact-info {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    display: inline-block;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.btn {
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--button-primary-bg);
+    color: var(--button-primary-text);
+    border: 1px solid var(--button-primary-bg);
+}
+
+.btn-primary:hover {
+    background-color: var(--linkedin-dark-blue);
+    border-color: var(--linkedin-dark-blue);
+}
+
+.btn-secondary {
+    background-color: var(--button-secondary-bg);
+    color: var(--button-primary-bg);
+    border: 1px solid var(--button-primary-bg);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(10, 102, 194, 0.1);
+}
+
+.btn-tertiary {
+    background-color: var(--button-tertiary-bg);
+    color: var(--button-tertiary-text);
+    border: 1px solid var(--linkedin-border-color);
+}
+
+.btn-tertiary:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+
+.section-card {
+    background-color: var(--card-bg-color);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 8px;
+    border: 1px solid var(--linkedin-border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 10px;
+}
+
+.section-card p {
+    font-size: 14px;
+    color: var(--linkedin-text-color);
+    flex-grow: 1;
+}
+
+.section-card a {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap; /* Evita quebra de linha do link */
+}
+
+.section-card .close-btn {
+    background: none;
+    border: none;
+    color: rgba(0,0,0,.6);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.suggestions {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.suggestions h3 {
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+.suggestions > p {
+    font-size: 12px;
+    color: var(--linkedin-secondary-text-color);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.suggestions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+.suggestion-item {
+    background-color: var(--linkedin-bg-color); /* Fundo um pouco mais claro */
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid var(--linkedin-border-color);
+}
+
+.suggestion-item i {
+    font-size: 24px;
+    color: var(--linkedin-blue);
+    margin-bottom: 8px;
+}
+
+.suggestion-item p:first-of-type {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.suggestion-item p:nth-of-type(2) {
+    font-size: 13px;
+    color: var(--linkedin-secondary-text-color);
+    margin-bottom: 12px;
+}
+
+.suggestion-item button {
+    background-color: transparent;
+    color: var(--linkedin-text-color);
+    border: 1px solid rgba(0,0,0,.6);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.suggestion-item button:hover {
+    background-color: rgba(0,0,0,0.05);
+    border-color: var(--linkedin-blue);
+    color: var(--linkedin-blue);
+}
+
+/* Para ícones de edição (lápis) */
+.profile-card .profile-info,
+.card h3 {
+    position: relative;
+}
+
+.profile-card .profile-info::after,
+.card h3::after {
+    /* Você pode adicionar um ícone de lápis aqui com CSS ou HTML */
+    /* content: '\f044'; */ /* Exemplo com FontAwesome */
+    /* font-family: 'Font Awesome 5 Free'; */
+    /* font-weight: 900; */
+    /* position: absolute; */
+    /* right: 0; */
+    /* top: 0; */
+    /* color: var(--linkedin-secondary-text-color); */
+    /* cursor: pointer; */
+}
+
+
+/* Adicionar estilos para as imagens de avatar e banner, caso não existam */
+/* Para as imagens que você forneceu, você precisaria salvá-las e referenciá-las */
+/* Ex: linkedin-logo.png, profile-small.jpg, eduarda-profile.jpg, banner.jpg, etc. */
+/* Se não tiver as imagens, pode usar placeholders ou cores sólidas */
+
+/* Exemplo de placeholder para o banner e avatares */
+.linkedin-logo {
+    background-color: #0a66c2; /* Cor do logo do LinkedIn */
+}
+
+.profile-small, .eduarda-profile, .laura-profile, .portal-temper-profile, .taylana-profile {
+    background-color: #ccc; /* Cor de placeholder para avatares */
+    border: 1px solid #aaa;
+}
+
+.profile-banner {
+    background-color: #d1e7dd; /* Cor de placeholder para o banner */
+}
+
+/* Exemplo de mídia query para responsividade básica (apenas um exemplo) */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-right ul {
+        display: none; /* Esconde o menu de navegação em telas menores */
+    }
+    .navbar {
+        justify-content: space-between;
+    }
+    .container {
+        flex-direction: column;
+        margin: 10px auto;
+        gap: 10px;
+    }
+    .sidebar-right, .main-content {
+        flex-basis: auto;
+        width: 100%;
+    }
+    .profile-header {
+        margin-top: -40px;
+        padding: 0 16px 16px 16px;
+    }
+    .profile-picture {
+        width: 120px;
+        height: 120px;
+    }
+    .profile-actions {
+        flex-wrap: wrap;
+    }
+    .section-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    .section-card .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+    .suggestions-grid {
+        grid-template-columns: 1fr;
+    }
+}
